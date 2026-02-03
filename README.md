@@ -1,4 +1,20 @@
-# Cotizador de Criptomonedas (React + TypeScript + Vite)
+<h1 align="center">🪙 Cotizador de Criptomonedas</h1>
+
+###
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
+</div>
+
+###
 
 Aplicación para cotizar el precio actual de criptomonedas frente a una moneda fiat. Permite seleccionar la criptomoneda (top por capitalización) y la moneda (USD, MXN, ARS, EUR, GBP), mostrando precio, máximos/mínimos del día, variación 24h, última actualización e imagen.
 
